@@ -1,0 +1,81 @@
+why int stores in 4 bytes but why char stores in 1 byte
+
+the range of char iss not mire than 255 which is equal to 1 bit storage capacity 
+
+
+list is group of object refrences 
+
+
+string and object created
+
+if 2 same ip compared then it stored in 1 same obj for ip like this 
+        String str="hello";
+
+if taken ip like this it creates new obj 
+        String str1=new String("hello");
+
+
+will compare the values of 2 diff obj 
+str.equals(str1)
+
+
+if used this then 2 obj are compared not its values 
+        System.out.println(str==str1);
+
+
+str.length  is wrong use this str.length() is correct
+
+
+string 
+-string
+-string builder
+-string buffer
+
+-string immutable
+-string builder mutable
+
+
+reverse a string
+2 methods
+1 using array time complexity O(n) - Stringrevwithchararraya
+2 directly reverse time complexity is more as we use more temp strings - Stringrevwithchararrayb
+so use method 1 for better time and space complexity 
+
+
+
+
+
+import java.util.ArrayList;
+class ArrayListExample
+{
+    public static void main(String[] args)
+    {
+        ArrayList<Integer> arrlis=new ArrayList<>();
+        arrlis.add(10);
+        arrlis.add(20);
+        arrlis.add(30);
+        System.out.println(arrlis);
+        System.out.println(arrlis.get(0));//prints value at the 0 index
+        arrlis.add(40);
+        arrlis.add(50);
+        System.out.println(arrlis);
+        arrlis.set(1,200);
+        System.out.println(arrlis);
+        arrlis.add(1,2000);//parameterised overloading we have 2 parameters
+        System.out.println(arrlis);
+        arrlis.remove(2);
+        System.out.println(arrlis);
+        arrlis.remove(Integer.valueOf(30));//will remove the first occurrence of 30 by creating the object refernce of integer 30 & Type of parameter is object if the item or value is not present in the arraylist then it will just print the same arraylist without any error
+        System.out.println(arrlis);
+        Collections.sort(arrlis);//will sort the array in ascending order
+        System.out.println(arrlis);
+        Collections.sort(arrlis,Collections.reverseOrder());//will sort the array in descending order
+        System.out.println(arrlis);
+
+
+using hash set will reduce the time complexity from O(n) to O(1) for searching,deleting,dding,removing duplicates
+
+	- by key and hash value 
+	- by time space trade off
+    }
+}
